@@ -3,7 +3,7 @@ import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_PATH = BASE_DIR / "data" 
-ANNOTATION_PATH = DATA_PATH / "annotation"
+ANNOTATION_PATH = DATA_PATH / "annotation2"
 SCRIPT_PATH = DATA_PATH / "friends.csv"
 SIDE_CHARACTERS = ["Rachel", "Monica", "Joey"]
 MIN_LENGTH = 15

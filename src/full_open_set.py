@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-ANNOTATION_PATH = Path(__file__).parent.parent / "data" / "annotation"
+ANNOTATION_PATH = Path(__file__).parent.parent / "data" / "annotation2"
 SIDE_CHARACTERS = ["Rachel", "Monica", "Joey"]
 OUTPUT_FILE = ANNOTATION_PATH / "open_coding.csv"
 def main():

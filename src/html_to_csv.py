@@ -71,19 +71,57 @@ def extract_line_raw(raw_line):
         return character, line
     return None, None
 
-def get_episode_dialogue(soup, filtered=True):
-    dialogue = []
-    lines = soup.find_all("p")
+def special_extract_line_filtered(raw_line):
+    if ":" in raw_line.get_text():
+        character, line = raw_line.get_text().split(":", 1)    
+        is_side_character = check_side_character(character)
+        if is_side_character:
+            line = line.strip()
+            line = re.sub(r"\s+", " ", line) # Make better whitespaces
+            no_stage_directions = re.sub(r"(?:\(.*?\)|\[.*?\])", " ", line) # Do not count stage directions in word count
+            if len(no_stage_directions.split()) >= 15: # Removes banter
+                return character, line
+    return None, None
+
+def special_extract_line_raw(raw_line):
+    if ":" in raw_line.get_text():
+        character, line = raw_line.get_text().split(":", 1)
+        return character, line
+    return None, None
+
+def special_parsing(paragraph, filtered, dialogue):
+    raw = re.sub(r"<br\s*/?>", "</p><p>", str(paragraph))
+    inner_soup = BeautifulSoup(raw, "html.parser")
+    lines = inner_soup.find_all("p")
     for raw_line in lines:
         if filtered:
-            character, line = extract_line_filtered(raw_line)
+            character, line = special_extract_line_filtered(raw_line)
         else:
-            character, line = extract_line_raw(raw_line)
+            character, line = special_extract_line_raw(raw_line)
         if character is not None:
             dialogue.append({
-                "character": character,
+                "character": character.strip(),
                 "line": line
             })
+    return dialogue
+
+
+def get_episode_dialogue(soup, filtered=True):
+    dialogue = []
+    paragraphs = soup.find_all("p")
+    for paragraph in paragraphs:
+        if paragraph.find("br"):
+            dialogue = special_parsing(paragraph, filtered, dialogue)
+        else:
+            if filtered:
+                character, line = extract_line_filtered(paragraph)
+            else:
+                character, line = extract_line_raw(paragraph)
+            if character is not None:
+                dialogue.append({
+                    "character": character.strip(),
+                    "line": line
+                })
     episode_df = pd.DataFrame(dialogue)
     return episode_df
 
