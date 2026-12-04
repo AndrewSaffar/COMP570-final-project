@@ -9,7 +9,10 @@ def main():
         dfs = []
         for character in SIDE_CHARACTERS:
             file = ANNOTATION_PATH / f"{character}_{set_name}_sample.csv"
-            dfs.append(pd.read_csv(file))
+            file_df = pd.read_csv(file)
+            if set_name == "single_annotation":
+                file_df = file_df.iloc[:-50]
+            dfs.append(file_df)
         df = pd.concat(dfs)
         df = df.sample(frac=1, random_state=42, ignore_index=True)
         df.to_csv(ANNOTATION_PATH / f"{set_name}.csv", index=False)
