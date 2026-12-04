@@ -8,7 +8,7 @@ It is important to note that this is different from WHO they are talking about o
 The types are:
 1. relationships
 2. family
-3. friendship and social life
+3. social life and friendship
 4. home, health, and daily life
 5. food and travel
 6. work and money
@@ -39,6 +39,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 - Include lines where the character talks about getting married or about someone else getting married
 - Include lines that are about sex or where the main point is sexual innuendo
 - Include lines that are about relationship with exes
+- Include lines with "I love [person]"
 
 **Exclusion rules:**
 - Exclude lines where the ex is treated as a friend rather than a discussion of a person as an ex
@@ -51,7 +52,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 - "Ok...ay. What we did was wrong. Oh god, I just had sex with somebody that wasn't alive during the Bicentennial." --> main focus is sex
 
 **Negative examples:**
-- "Me? I'm great! I'm fine! I'm sooo good!! But, you know who's not great?! Men! You're a man right Ross?!" --> statement is about men but too general so classified as friendship and social life as a general comment
+- "Me? I'm great! I'm fine! I'm sooo good!! But, you know who's not great?! Men! You're a man right Ross?!" --> statement is about men but too general so classified as social life and friendship as a general comment
 - "We'll try to be more careful okay? It's just that, we don't want everyone to know because this is going really well, and maybe the reason it's going really well is because it's a secret." --> although people who have watched the show can guess that this is about keeping a romantic relationship secret, since it is not clear, this would be under the problems, plans and secrets category since it is about keeping something a secret
 - "Hey, what is with the secrecy Phoebe? Huh? And what about this Denise, is she cute?" --> here, although Joey is asking about if someone is cute, the main point of the line is about the secrecy
 
@@ -80,14 +81,14 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 **Negative examples:**
 - "Well, we've got to find a new pediatrician. Ross was getting sick last night, and I think Emma may have caught it." --> although this mentions a family member (spouse and daughter), the line is primarily about finding a pediatrician which is part of the home, health and daily life type
 - "But my mom always makes them. It's like a tradition. You get a little piece of turkey on your fork, a little cranberry sauce, and a tot! It's bad enough I can't be with my family because of my disease." --> here, although we are mentoning the mom, the statement is primarily about food so it is sorted into the food and travel type
-- "Oh, by the way Mon, I don't think the mailman liked your cookies. Here are the ornaments your mom sent. [hands her a smashed box]" --> here, the mother is mentioned again but this statement is mostly about the mailman and his behaviour so it belongs to friendship and social life
+- "Oh, by the way Mon, I don't think the mailman liked your cookies. Here are the ornaments your mom sent. [hands her a smashed box]" --> here, the mother is mentioned again but this statement is mostly about the mailman and his behaviour so it belongs to social life and friendship
 
 **Edge cases:**
 - "(hangs up the phone) Wow! Well, my folks really liked it! So what-what did you guys think? (Phoebe smiles, walks up to him, and presses her breasts against him.) It wasn't that good." --> it is unclear what "it" is and the only topic that can be deciphered from this is "family" through the character mentioning their "folks"
 - "Well I was gonna tell him that I'm-I'm gonna have the baby and he can be as involved as he wants." --> although this mentions an anonymous "him", it is clear that this statement is about parenting this baby and therefore falls into family
 
 
-## Friendship and social life
+## Social life and friendship
 
 **Definition:** Any statement that displays the relationships / interactions between people that do not qualify as romantic or familial relationships.
 
@@ -116,7 +117,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 - "Come on. This guy's great. His name's Bob. He's Angela's... brother. He's smart, he's sophisticated, and he has a real job. Me, I go on three auditions a month and call myself an actor, but Bob is..." --> although this is about another person, the line is not about interaction with this other person, therefore it is just an observation/statement
 
 **Edge cases:**
-- "Okay. All right Dina, well let's talk about the different areas of fashion that you could get involved in. Let's see, there's design, but you may need a whole other degree for that. Uh, there's-there's sales, which is great because you get to travel..." --> this statement fits both the helping friends and maybe the work criteria, but since there is not definite indication that this is about work and not just a hobby, it is sorted into the friendship and social life type
+- "Okay. All right Dina, well let's talk about the different areas of fashion that you could get involved in. Let's see, there's design, but you may need a whole other degree for that. Uh, there's-there's sales, which is great because you get to travel..." --> this statement fits both the helping friends and maybe the work criteria, but since there is not definite indication that this is about work and not just a hobby, it is sorted into the social life and friendship type
 - "(on phone) Excuse me, I'm sorry, I'm gonna have to call you back, I've got a Shemp in my office. (hangs up) (to Ross) What are you doing?" --> here someone who has watched the show might think that this is about Rachel and Ross sneaking around but since it is unclear, it gets categorized under interactions with a friend/any other people
 
 
@@ -141,7 +142,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 **Negative examples:**
 - "Oh, gosh, this is so weird. I mean, his whole life was in this apartment, and now it's gone. You know, I think it would be nice if we just took a few moments, for Mr. Heckles. I mean, he was kind of a pain, he was, but he was a person. (She ends up standing behind the magnifying glass and everyone is laughing.) (Realizes.)You're all going to hell." --> although the statement mentions an apartment, the key point about this statement is reminiscing about something
 - "Oh, I don't want him to wake up alone. I should go to the hospital!" --> this line mentions the hospital which is related to health but it is ultimately about supporting a friend
-- "Well, I tried. But then he had a shampoo related emergency. So I guess now it's your turn again." --> this could be about showering or health due to getting injured by the shampoo but the statement seems to be more about problem solving and helping a friend so falls under friendship and social life
+- "Well, I tried. But then he had a shampoo related emergency. So I guess now it's your turn again." --> this could be about showering or health due to getting injured by the shampoo but the statement seems to be more about problem solving and helping a friend so falls under social life and friendship
 
 
 **Edge cases:**
@@ -229,7 +230,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 **Negative examples:**
 - "Okay. (Opens the card and reads it.) Happy birthday Grandma! It's better to be over the hill (starting to cry) than buried under it. (Breaks down as everyone glares at them.) All our love Monica and Chandler. (Crying) That's funny, yeah!" --> although the character is likely experiencing grief as they say the line, WHAT they are talking about is the Grandma
 - "Yes, thank you so much. And again, we're so sorry. We could not feel worse about it." --> although being sorry usually comes with a certain feeling, apologies are classified as prosocial behaviours under our typology
-- "Well, Ross, we were worried about you. We didn't know how you were going to react." --> worry is mentioned but this is primarily about Ross and his potential future behaviours so is classfified as friendship and social life following our exclusion rules
+- "Well, Ross, we were worried about you. We didn't know how you were going to react." --> worry is mentioned but this is primarily about Ross and his potential future behaviours so is classfified as social life and friendship following our exclusion rules
 
 **Edge cases:**
 - "Look, there's nothing I can do for him right now, he's still in his sweat pants, that's still Phase One. You know? I'll be back for Phase Two, I would never miss Phase Two." --> the phases seem to be pointing more to a plan than regular support for friends
@@ -242,7 +243,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 
 **Inclusion rules:**
 - Include lines where a character is recounting a memory or story
-- Include lines that are observations a chracter has
+- Include lines that are observations a character has
 - Include lines that are general comment on the world around them
 - Include lines about something happening right now
 - Include facts/tips/tricks about life
@@ -275,10 +276,10 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 
 
 ## Additional rules
-- **Order of assignment if a main point cannot be found:** food and travel > work and money > home, health, and daily life > relationships > family > emotions, plans, and secrets > memories, observations, and comments > friendship and social life > other 
-- If talking about an ex that is now a friend, determine if the character is talking about this person as their ex or as their friend to be able to discriminate between the Relationships and Friendship and social life types.
+- **Order of assignment if a main point cannot be found:** food and travel > work and money > home, health, and daily life > relationships > family > emotions, plans, and secrets > memories, observations, and comments > social life and friendship > other 
+- If talking about an ex that is now a friend, determine if the character is talking about this person as their ex or as their friend to be able to discriminate between the Relationships and social life and friendship types.
 - Monica is a chef, when evaluating a statement about food or work, make sure to identify if the statement is about the food itself or about her work as a chef.
-- In the case where the relationship with the person talked about is unclear, look for what other topic the line could actually be talking about, otherwise sort it into friendship and social life as a line about any other person
+- In the case where the relationship with the person talked about is unclear, look for what other topic the line could actually be talking about, otherwise sort it into social life and friendship as a line about any other person
 
 
 # Argument or evidence for comprehensivenes
