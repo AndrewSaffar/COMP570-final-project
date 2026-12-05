@@ -25,7 +25,7 @@ def llm_classify(character, line):
     """
 
     interaction = client.interactions.create(
-        model="gemini-4-hydrogen",
+        model="gemini-3.5-flash-lite",
         input=PROMPT
     )
     return interaction.output_text
@@ -38,7 +38,7 @@ def main():
     for index in tqdm(df.index):
         df.loc[index, "llm"] = llm_classify(df.loc[index, "character"], df.loc[index, "line"])
         df.loc[index, "gold"] = gold_df.loc[index, "resolved"]
-        df.loc[[index]].to_csv(ANNOTATION_DIR / 'double_annotation_llm_2.csv', encoding='utf-8', index=False, mode='a', header=is_first_row)
+        df.loc[[index]].to_csv(ANNOTATION_DIR / 'double_annotation_llm.csv', encoding='utf-8', index=False, mode='a', header=is_first_row)
         is_first_row = False
         sleep(3)
 
