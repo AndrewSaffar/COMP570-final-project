@@ -20,8 +20,9 @@ def main():
     parser.add_argument('-o', type=str, help="JSON file in which to dump the output (will save in /data/annotation2). Prints to terminal if None.")
     args = parser.parse_args()
     
-    DATA_ANNOTATION_PATH = Path(__file__).parent.parent / "data/annotation2"
-    input_file = DATA_ANNOTATION_PATH / args.i
+    data_annotation_path = Path(__file__).parent.parent / "data/annotation2"
+    output_path = Path(__file__).parent.parent / 'data' / 'characterization' / args.o
+    input_file = data_annotation_path / args.i
 
     line_col = args.l
     topic_col = args.t
@@ -50,8 +51,8 @@ def main():
     output = {}
     for i, topic in enumerate(topics):
         output[topic] = [feature_names[word_idx] for word_idx in top_n_idx[i]]
-    if args.o:
-        with open(DATA_ANNOTATION_PATH / args.o, 'w', encoding='utf-8') as f:
+    if output_path:
+        with open(output_path, 'w', encoding='utf-8') as f:
             json.dump(output, f, indent=4, ensure_ascii=False)
     else:
         print(output)
