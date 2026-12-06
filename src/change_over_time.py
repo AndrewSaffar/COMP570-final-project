@@ -12,7 +12,7 @@ TYPES = [
     "emotions, plans, and secrets",
     "memories, observations, and comments"
 ]
-FINAL_FILE = Path(__file__).resolve().parent.parent / "data/annotation2/single_annotation_aurelie.csv"
+FINAL_FILE = Path(__file__).resolve().parent.parent / "data/annotation2/single_annotation_completed.csv"
 
 df = pd.read_csv(FINAL_FILE)
 
@@ -38,6 +38,7 @@ for character in CHARACTERS:
         values = period["annotation"].value_counts().rename(f"period_{i}")
         change_over_time = pd.concat([change_over_time, values], axis=1)
 
-    print(f"Change over time for {character}:")
-    print(change_over_time.reindex(TYPES).fillna(0))
-    print("--------------------\n")
+    with pd.option_context('display.max_columns', None):
+        print(f"Change over time for {character}:")
+        print(change_over_time.reindex(TYPES).fillna(0))
+        print("--------------------\n")
