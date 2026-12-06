@@ -1,6 +1,5 @@
 Accuracy: 54.00%
 
-
 home, health, and daily life
 Precision: 22.22%
 Recall: 80.00%
@@ -49,12 +48,12 @@ Recall: 47.06%
 
 === CONFUSION MATRIX ===
                                               Pred: home, health, and daily life  Pred: social life and friendship  Pred: emotions, plans, and secrets  Pred: family  Pred: relationships  Pred: food and travel  Pred: work and money  Pred: other  Pred: memories, observations, and comments
-Actual: home, health, and daily life                                           8                                 0                                   0             1                    4                      0                     0            1                                           4
-Actual: social life and friendship                                             1                                10                                   0             0                    1                      0                     2            0                                           0
-Actual: emotions, plans, and secrets                                           0                                 0                                   9             1                    0                      0                     1            0                                           1
-Actual: family                                                                 1                                 0                                   0             4                    0                      0                     0            0                                           0
-Actual: relationships                                                          0                                 0                                   2            10                   16                      0                     1            3                                           2
-Actual: food and travel                                                        1                                 0                                   1             0                    1                      0                     0            1                                           0
-Actual: work and money                                                         3                                 1                                   0             0                    1                      0                    10            1                                           0
-Actual: other                                                                  4                                 0                                   1             2                    4                      0                     2            8                                           3
-Actual: memories, observations, and comments                                   0                                 0                                   0             0                    4                      0                     1            2                                          16
+Actual: home, health, and daily life                                           4                                 0                                   1             0                    0                      0                     0            0                                           0
+Actual: social life and friendship                                             2                                 8                                   4             0                    2                      1                     3            0                                           4
+Actual: emotions, plans, and secrets                                           1                                 1                                   8             0                    0                      0                     4            0                                           4
+Actual: family                                                                 0                                 0                                   1            10                    2                      0                     0            0                                           1
+Actual: relationships                                                          0                                 1                                   3             1                   10                      0                     0            0                                           1
+Actual: food and travel                                                        1                                 0                                   0             0                    1                      9                     1            0                                           0
+Actual: work and money                                                         0                                 2                                   0             0                    1                      0                    16            0                                           4
+Actual: other                                                                  0                                 1                                   1             0                    0                      1                     0            0                                           1
+Actual: memories, observations, and comments                                  10                                 3                                   0             0                    1                      2                     2            0                                          16

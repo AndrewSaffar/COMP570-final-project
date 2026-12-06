@@ -1,20 +1,20 @@
-topic_1: Romance, dating, sex and marriage, including relationship doubts, break-ups, infidelity, weddings and flirtatious or sexual banter.
+relationships: Romance, dating, sex and marriage, including relationship doubts, break-ups, infidelity, weddings and flirtatious or sexual banter.
 
-topic_2: Pregnancy, babies, parenthood and family, including wanting or planning children, baby care, and family ties with siblings and parents.
+family: Pregnancy, babies, parenthood and family, including wanting or planning children, baby care, and family ties with siblings and parents.
 
-topic_3: Interpersonal dynamics among friends: giving reassurance, apologizing, vouching for or defending others, sharing secrets, and working through disagreements or hurt feelings.
+social life and friendship: Interpersonal dynamics among friends: giving reassurance, apologizing, vouching for or defending others, sharing secrets, and working through disagreements or hurt feelings.
 
-topic_4: Shared living and domestic life, including roommates, apartments, furniture, household items, and everyday home annoyances or health complaints.
+home, health, and daily life: Shared living and domestic life, including roommates, apartments, furniture, household items, and everyday home annoyances or health complaints.
 
-topic_5: Food, drinks and everyday activities, including cooking, baking, coffee, meals and errands, mostly in light, casual exchanges.
+food and travel: Food, drinks and everyday activities, including cooking, baking, coffee, meals and errands, mostly in light, casual exchanges.
 
-topic_6: Work, money and careers, including jobs, auditions, acting, restaurant and business matters, payments, and favors or advice about earning and spending.
+work and money: Work, money and careers, including jobs, auditions, acting, restaurant and business matters, payments, and favors or advice about earning and spending.
 
-topic_7: Emotionally charged personal decisions and encouragement, such as confessing, deciding, supporting someone, standing up for oneself, or taking on a challenge.
+emotions, plans, and secrets: Emotionally charged personal decisions and encouragement, such as confessing, deciding, supporting someone, standing up for oneself, or taking on a challenge.
 
-topic_8: Everyday scenes and logistics with a lot of physical action and incidental detail, such as phone calls, objects, places and routine activities, often punctuated by jokes and teasing.
+memories, observations, and comments: Everyday scenes and logistics with a lot of physical action and incidental detail, such as phone calls, objects, places and routine activities, often punctuated by jokes and teasing.
 
-topic_9: A small, mixed group of quirky, comedic or exaggerated lines, including absurd situations, outbursts, jokes and offbeat references with no single unifying theme.
+other: A small, mixed group of quirky, comedic or exaggerated lines, including absurd situations, outbursts, jokes and offbeat references with no single unifying theme.
 
 Characterization made by Claude Sonnet 5.5
 Prompt:

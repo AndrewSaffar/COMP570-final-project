@@ -4,11 +4,6 @@ from pathlib import Path
 from sklearn.metrics import cohen_kappa_score, confusion_matrix, precision_score, recall_score, accuracy_score
 import argparse
 
-
-def compute_kappa(annotator1, annotator2):
-    kappa = cohen_kappa_score(list(annotator1), list(annotator2))
-    return kappa
-
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('-i', type=str, default="double_annotation_llm.csv", help="CSV file to compute scores on (must be located in /data/annotation2)")
@@ -24,12 +19,11 @@ def main():
 
     df = pd.read_csv(DATA_ANNOTATION_PATH / args.i)
 
-    gold = df["gold"].str.lower()
-    llm = df["llm"].str.lower()
+    gold = df["gold"].astype(str).str.strip().str.lower()
+    llm = df["llm"].astype(str).str.strip().str.lower()
 
     accuracy = accuracy_score(gold, llm) * 100
-    print(f"Accuracy: {accuracy:.2f}%")
-    print('\n')
+    print(f"Accuracy: {accuracy:.2f}%\n")
 
     topics = list(df['gold'].unique())
     for topic in topics:
@@ -40,7 +34,7 @@ def main():
         print(f"Recall: {recall:.2f}%")
         print('\n')
 
-    cm = confusion_matrix(gold, llm)
+    cm = confusion_matrix(gold, llm, labels=topics)
     cm_df = pd.DataFrame(
         cm,
         index=[f"Actual: {topic}" for topic in topics],
