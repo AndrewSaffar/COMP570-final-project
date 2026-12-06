@@ -1,0 +1,54 @@
+NaN values for annotator 1: 0
+NaN values for annotator 2: 0
+
+
+Raw agreement rate: 76.66666666666667%
+Cohen's Kappa: 0.73
+
+
+NaN values for resolutions: 0
+home, health, and daily life
+Raw agreement rate: 80.0% (5 labels)
+Cohen's Kappa: 0.00
+
+
+social life and friendship
+Raw agreement rate: 75.0% (24 labels)
+Cohen's Kappa: 0.06
+
+
+emotions, plans, and secrets
+Raw agreement rate: 66.66666666666666% (18 labels)
+Cohen's Kappa: 0.02
+
+
+family
+Raw agreement rate: 85.71428571428571% (14 labels)
+Cohen's Kappa: 0.00
+
+
+relationships
+Raw agreement rate: 93.75% (16 labels)
+Cohen's Kappa: 0.00
+
+
+food and travel
+Raw agreement rate: 83.33333333333334% (12 labels)
+Cohen's Kappa: 0.00
+
+
+work and money
+Raw agreement rate: 69.56521739130434% (23 labels)
+Cohen's Kappa: 0.01
+
+
+other
+Raw agreement rate: 50.0% (4 labels)
+Cohen's Kappa: 0.33
+
+
+memories, observations, and comments
+Raw agreement rate: 76.47058823529412% (34 labels)
+Cohen's Kappa: -0.08
+
+
