@@ -125,16 +125,35 @@ def get_episode_dialogue(soup, filtered=True):
     episode_df = pd.DataFrame(dialogue)
     return episode_df
 
+def count_lines(file):
+    count = 0
+
+    for line in file.splitlines():
+            if any(line_marker in line for line_marker in ["<p>", "<P>", "<b>", "<B>", "<br>"]):
+                text = BeautifulSoup(line, "html.parser").get_text(strip=True)
+                if text:
+                    count += 1
+    
+    return count
+
 
 def main():
     df_raw = pd.DataFrame(columns=["season", "episode", "title", "character", "line"])
     df = pd.DataFrame(columns=["season", "episode", "title", "character", "line"])
-    htm_files = get_all_script_files()    
+    htm_files = get_all_script_files()   
+    line_count = 0 
+    raw_count = 0
+    filtered_count = 0
+    print(len(htm_files))
     for file in tqdm(htm_files):
         season, episode = get_season_episode(file)
 
         with open(file, "r", encoding="utf-8", errors="replace") as file: # See if we could do errors="ignore" instead of "replace"
             content = file.read()
+
+        episode_count = count_lines(content)
+        line_count += episode_count
+        
         soup = BeautifulSoup(content, "html5lib") # Address paragraphs with wrong closing tag
         soup = soup.prettify()
         soup = BeautifulSoup(soup, "html.parser")
@@ -146,18 +165,25 @@ def main():
         episode_df_raw["season"] = season
         episode_df_raw["episode"] = episode
         episode_df_raw["title"] = title
+        raw_count += len(episode_df_raw)
         
         episode_df["season"] = season
         episode_df["episode"] = episode
         episode_df["title"] = title
+        filtered_count += len(episode_df)
+        # print(f"Season {season} episode {episode}: total = {episode_count}, raw = {len(episode_df_raw)}, filtered = {len(episode_df)}")
 
         df_raw = pd.concat([df_raw, episode_df_raw], ignore_index = True)
         df = pd.concat([df, episode_df], ignore_index = True)
 
     df_raw.to_csv(OUTPUT_FILE_RAW, index=False)
     df.to_csv(OUTPUT_FILE, index=False)
+    print(f"There are {line_count} total lines.")
+    print(f"There are {raw_count} spoken lines.")
+    print(f"There are {filtered_count} filtered lines.")
 
 
 if __name__ == "__main__":
     main()
 
+## Episode 1, seaosn 5 for checking the count

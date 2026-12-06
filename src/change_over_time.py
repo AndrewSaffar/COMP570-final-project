@@ -12,7 +12,7 @@ TYPES = [
     "emotions, plans, and secrets",
     "memories, observations, and comments"
 ]
-FINAL_FILE = Path(__file__).resolve().parent.parent / "data/annotation2/single_annotation_completed.csv"
+FINAL_FILE = Path(__file__).resolve().parent.parent / "data/annotation2/all_annotated_lines.csv"
 
 df = pd.read_csv(FINAL_FILE)
 
