@@ -2,7 +2,7 @@ NaN values for annotator 1: 0
 NaN values for annotator 2: 0
 
 
-Raw agreement rate: 76.66666666666667%
-Cohen's Kappa: 0.73
+Raw agreement rate: 46.0%
+Cohen's Kappa: 0.33
 
 
