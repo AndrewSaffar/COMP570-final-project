@@ -1,0 +1,47 @@
+﻿GENERAL NOTE / TIE-BREAKING CRITERIA: Check the categories in the order listed in this codebook. If multiple categories fit a line, assign the line to the first category in order of appearance.
+
+
+1. Romantic Relationships: The line talks about dating, romance, or sex.
+Includes:
+* Lines that refer to an indication of romantic interests.
+Excludes:
+* Mundane, platonic relationships
+
+
+2. Other Characters: The line primarily is about another character.
+Includes:
+* Asking someone to do something.
+* Talking about another characters’ traits.
+Excludes:
+* Non-human characters.
+
+
+3. Possessions / Physical Objects: The line talks about a non-human, physical thing.
+Includes:
+* Things, like a car or money
+* Non-human animals, like dogs or squirrels.
+Excludes:
+* Humans.
+* Non-physical concepts, like time.
+
+
+4. Events: The line primarily talks about events or plans occurring in the past, present, or future.
+Includes:
+* Memories and/or reminiscing
+* Scheduling
+* A description of what is currently happening
+Excludes:
+* Outside of scheduling or dialogue with a clear intent to make something happen, hypothetical events are not to be included (example: “I mean, who knows how long it's gonna take for someone else to give us a baby? What if, what if no one ever picks us?”).
+
+
+5. Themself: The line primarily is about themselves.
+Includes:
+* Apologizing for a mistake
+* Talking about their own traits
+Excludes:
+* Lines talking about their possessions (this would belong in the previous category Possessions / Physical Objects)
+
+
+6. Other
+Includes:
+* Everything that doesn’t fit in the above categories

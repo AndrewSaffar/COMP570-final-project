@@ -51,7 +51,7 @@ for df_name in ["filtered", "sample"]:
         print("------------\n")
 
 plt.rcParams['font.size'] = 12
-fig, axs = plt.subplots(ncols=1, nrows=3)
+fig, axs = plt.subplots(ncols=1, nrows=3, sharex=True)
 final_line_df = pd.DataFrame(all_lines_data)
 for i, character in enumerate(CHARACTERS):
     final_line_df[f"filtered_{character}"] = 100 * final_line_df[f"filtered_{character}"] / sum(final_line_df[f"filtered_{character}"])
@@ -60,7 +60,9 @@ for i, character in enumerate(CHARACTERS):
     axs[i].plot(final_line_df["seasons"], final_line_df[f"sample_{character}"], label = "sample")
     axs[i].plot(final_line_df["seasons"], final_line_df[f"filtered_{character}"], label = "filtered")
     axs[i].set_title(f"Distribution of lines for {character}")
-    axs[i].legend()
+    axs[i].legend(loc="upper left")
+    axs[i].set_ylabel("Percentage of lines (%)")
 
+fig.supxlabel("Season")
 fig.tight_layout()
 plt.show()
