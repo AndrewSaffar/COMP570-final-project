@@ -57,7 +57,9 @@ def main():
             print(topic)
             print(f"Raw agreement rate: {agreement}% ({len(topic_df)} labels)")
             try: 
-                kappa = compute_kappa(annotator1, annotator2)
+                a1_binary = (df[annotator1_col_name] == topic)
+                a2_binary = (df[annotator2_col_name] == topic)
+                kappa = compute_kappa(a1_binary, a2_binary)
                 print(f"Cohen's Kappa: {kappa:.2f}")  
             except: 
                 print(f"Error for Cohen's Kappa") 
