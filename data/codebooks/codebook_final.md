@@ -2,6 +2,7 @@
 We are trying to understand what Monica, Rachel, and Joey talk about most often throughout the show FRIENDS. 
 At each time, the topic aims to discern WHAT the character is talking about.
 It is important to note that this is different from WHO they are talking about or talking to.
+DO NOT use any knowledge of the show to assign a topic, pretend you have never seen it.
 
 
 # Overview of the types and their relation to one another
@@ -62,7 +63,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 
 
 ## Family
-**Definition:** Any statement that mentions family members (exclusing the spouse), starting a family, or parenting duties.
+**Definition:** Any statement that mentions family members (excluding the spouse), starting a family, or parenting duties.
 
 **Inclusion rules:**
 - Include lines where someone is talking about their family members or other people's family members
@@ -124,7 +125,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 
 ## Home, health and daily life
 
-**Definition:** Any statement related to someone's home, health, or daily life.
+**Definition:** Any statement related to where someone lives, someone's home, health, or daily life.
 
 **Inclusion rules:**
 - Include lines about where someone lives or home furniture / maintenance / rooms of the house
@@ -268,7 +269,7 @@ Types 7 and 8 refer to life experiences, the characters as individuals with thou
 
 ## Other  
 
-**Definition:** Other
+**Definition:** Any statement that does not fit any of the other types.
 
 **Inclusion rules:** Does not fit in any other topic.
 
