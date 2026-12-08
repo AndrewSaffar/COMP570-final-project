@@ -7,48 +7,48 @@ Cohen's Kappa: 0.73
 
 
 NaN values for resolutions: 0
-home, health, and daily life
-Raw agreement rate: 80.0% (5 labels)
+home, health, and daily life (5 labels)
+Raw agreement rate: 96.66666666666667%
 Cohen's Kappa: 0.60
 
 
-social life and friendship
-Raw agreement rate: 75.0% (24 labels)
+social life and friendship (24 labels)
+Raw agreement rate: 90.0%
 Cohen's Kappa: 0.65
 
 
-emotions, plans, and secrets
-Raw agreement rate: 66.66666666666666% (18 labels)
+emotions, plans, and secrets (18 labels)
+Raw agreement rate: 93.33333333333333%
 Cohen's Kappa: 0.67
 
 
-family
-Raw agreement rate: 85.71428571428571% (14 labels)
+family (14 labels)
+Raw agreement rate: 98.0%
 Cohen's Kappa: 0.88
 
 
-relationships
-Raw agreement rate: 93.75% (16 labels)
+relationships (16 labels)
+Raw agreement rate: 96.66666666666667%
 Cohen's Kappa: 0.84
 
 
-food and travel
-Raw agreement rate: 83.33333333333334% (12 labels)
+food and travel (12 labels)
+Raw agreement rate: 98.66666666666667%
 Cohen's Kappa: 0.90
 
 
-work and money
-Raw agreement rate: 69.56521739130434% (23 labels)
+work and money (23 labels)
+Raw agreement rate: 95.33333333333334%
 Cohen's Kappa: 0.79
 
 
-other
-Raw agreement rate: 50.0% (4 labels)
+other (4 labels)
+Raw agreement rate: 100.0%
 Cohen's Kappa: 1.00
 
 
-memories, observations, and comments
-Raw agreement rate: 76.47058823529412% (34 labels)
+memories, observations, and comments (34 labels)
+Raw agreement rate: 84.66666666666667%
 Cohen's Kappa: 0.59
 
 

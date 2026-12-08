@@ -34,6 +34,7 @@ def main():
     annotator2_col_name = args.a2
     df[annotator1_col_name] = df[annotator1_col_name].str.lower()
     df[annotator2_col_name] = df[annotator2_col_name].str.lower()
+    df[gold_column] = df[gold_column].str.lower()
 
     annotator1 = df[annotator1_col_name]
     annotator2 = df[annotator2_col_name]
@@ -50,15 +51,13 @@ def main():
         topics = list(df[gold_column].unique())
         print(f"NaN values for resolutions: {df[gold_column].isna().sum()}")
         for topic in topics:
-            topic_df = df[df[gold_column]==topic]
-            annotator1 = topic_df[annotator1_col_name]
-            annotator2 = topic_df[annotator2_col_name]
-            agreement = compute_agreement(annotator1, annotator2, len(topic_df))
-            print(topic)
-            print(f"Raw agreement rate: {agreement}% ({len(topic_df)} labels)")
+            a1_binary = (df[annotator1_col_name] == topic)
+            a2_binary = (df[annotator2_col_name] == topic)
+            agreement = compute_agreement(a1_binary, a2_binary, len(df))
+            count = (df[gold_column] == topic).sum()
+            print(f"{topic} ({count} labels)")
+            print(f"Raw agreement rate: {agreement}%")
             try: 
-                a1_binary = (df[annotator1_col_name] == topic)
-                a2_binary = (df[annotator2_col_name] == topic)
                 kappa = compute_kappa(a1_binary, a2_binary)
                 print(f"Cohen's Kappa: {kappa:.2f}")  
             except: 
